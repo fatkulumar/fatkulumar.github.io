@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bot CS — Multi-Tenant WhatsApp + Telegram Screenshots</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0e14;
+      --card: #131823;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1.25rem 4rem;
+    }
+    .container { max-width: 1180px; margin: 0 auto; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 { font-size: 1.5rem; font-weight: 700; }
+    .subtitle { color: var(--muted); font-size: 0.9rem; margin-top: 0.25rem; }
+    .back-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.45rem 0.9rem;
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      border-radius: 8px;
+    }
+    .back-link:hover { background: rgba(52, 211, 153, 0.1); }
+    nav.toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+    }
+    nav.toc a {
+      font-size: 0.8rem;
+      color: var(--text);
+      text-decoration: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+    }
+    nav.toc a:hover { border-color: var(--accent); color: var(--accent); }
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin: 2.25rem 0 0.35rem;
+      color: var(--accent);
+    }
+    .section-desc {
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-bottom: 1rem;
+    }
+    .grid-web {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 1.25rem;
+    }
+    figure {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    figcaption {
+      padding: 0.75rem 1rem;
+      font-size: 0.83rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+    figcaption strong { color: var(--text); display: block; margin-bottom: 0.15rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Bot CS — Multi-Tenant WhatsApp + Telegram</h1>
+        <p class="subtitle">Satu engine AI &amp; human handoff untuk banyak klien (tenant) dengan katalog, jadwal, dan inbox terpadu</p>
+      </div>
+      <a href="../index.html" class="back-link">← Kembali ke Portfolio</a>
+    </header>
+
+    <nav class="toc">
+      <a href="#auth">Auth &amp; Onboarding</a>
+      <a href="#tenant">Role Tenant (Operasional &amp; Inbox)</a>
+      <a href="#platform">Role Platform Admin (Lintas Tenant)</a>
+    </nav>
+
+    <h2 id="auth">Publik — Autentikasi &amp; Onboarding Tenant</h2>
+    <p class="section-desc">Halaman masuk dashboard dan pendaftaran bisnis/tenant baru.</p>
+    <div class="grid-web">
+      <figure>
+        <a href="login.png" target="_blank"><img src="login.png" alt="Login BotCS" loading="lazy" /></a>
+        <figcaption><strong>Login Portal (/login)</strong>Masuk untuk Owner, Staf Tenant, maupun Admin Platform</figcaption>
+      </figure>
+      <figure>
+        <a href="onboarding.png" target="_blank"><img src="onboarding.png" alt="Onboarding Tenant" loading="lazy" /></a>
+        <figcaption><strong>Onboarding Bisnis (/onboarding)</strong>Setup tenant baru, katalog layanan &amp; koneksi WhatsApp</figcaption>
+      </figure>
+    </div>
+
+    <h2 id="tenant">Role Tenant — Operasional, Inbox &amp; Booking</h2>
+    <p class="section-desc">Dashboard harian tenant untuk memantau metrik token/pesan, mengambil alih percakapan pelanggan (handoff), dan melihat riwayat booking.</p>
+    <div class="grid-web">
+      <figure>
+        <a href="owner-home.png" target="_blank"><img src="owner-home.png" alt="Beranda Tenant" loading="lazy" /></a>
+        <figcaption><strong>Beranda Tenant (/home)</strong>Ringkasan pemakaian token, pesan WhatsApp, booking &amp; eskalasi</figcaption>
+      </figure>
+      <figure>
+        <a href="owner-inbox.png" target="_blank"><img src="owner-inbox.png" alt="Inbox Percakapan" loading="lazy" /></a>
+        <figcaption><strong>Inbox Handoff (/inbox)</strong>Percakapan pelanggan WhatsApp &amp; ambil alih balasan manusia</figcaption>
+      </figure>
+      <figure>
+        <a href="owner-bookings.png" target="_blank"><img src="owner-bookings.png" alt="Riwayat dan Booking" loading="lazy" /></a>
+        <figcaption><strong>Riwayat &amp; Booking (/bookings)</strong>Daftar janji temu &amp; jadwal layanan pelanggan</figcaption>
+      </figure>
+      <figure>
+        <a href="owner-usage.png" target="_blank"><img src="owner-usage.png" alt="Penggunaan Token" loading="lazy" /></a>
+        <figcaption><strong>Penggunaan (/usage)</strong>Monitoring kuota token LLM &amp; volume pesan bulanan</figcaption>
+      </figure>
+      <figure>
+        <a href="owner-guide.png" target="_blank"><img src="owner-guide.png" alt="Panduan Integrasi" loading="lazy" /></a>
+        <figcaption><strong>Panduan Integrasi (/guide)</strong>Langkah setup webhook WhatsApp Cloud API &amp; bot Telegram</figcaption>
+      </figure>
+    </div>
+
+    <h2 id="platform">Role Platform Admin — Manajemen Lintas Tenant</h2>
+    <p class="section-desc">Panel pengelola platform untuk mengawasi seluruh tenant, paket langganan, tagihan, dan pengguna.</p>
+    <div class="grid-web">
+      <figure>
+        <a href="platform-overview.png" target="_blank"><img src="platform-overview.png" alt="Admin Platform Overview" loading="lazy" /></a>
+        <figcaption><strong>Admin Platform (/platform)</strong>Daftar seluruh tenant, kuota token, pesan WA &amp; status langganan</figcaption>
+      </figure>
+      <figure>
+        <a href="platform-users.png" target="_blank"><img src="platform-users.png" alt="Manajemen Pengguna Platform" loading="lazy" /></a>
+        <figcaption><strong>Pengguna (/platform/users)</strong>Kelola akun owner, staf &amp; akses platform admin</figcaption>
+      </figure>
+      <figure>
+        <a href="platform-plans.png" target="_blank"><img src="platform-plans.png" alt="Paket Langganan" loading="lazy" /></a>
+        <figcaption><strong>Paket (/platform/plans)</strong>Konfigurasi paket langganan &amp; batas kuota per tenant</figcaption>
+      </figure>
+      <figure>
+        <a href="platform-invoices.png" target="_blank"><img src="platform-invoices.png" alt="Tagihan Lintas Tenant" loading="lazy" /></a>
+        <figcaption><strong>Tagihan (/platform/invoices)</strong>Monitoring invoice &amp; status pembayaran seluruh tenant</figcaption>
+      </figure>
+    </div>
+  </div>
+</body>
+</html>
