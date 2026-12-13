@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Local Super-App — Screenshots Semua Role</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0e14;
+      --card: #131823;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #6ee7f7;
+      --green: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1.25rem 4rem;
+    }
+    .container { max-width: 1180px; margin: 0 auto; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 { font-size: 1.5rem; font-weight: 700; }
+    .subtitle { color: var(--muted); font-size: 0.9rem; margin-top: 0.25rem; }
+    .back-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.45rem 0.9rem;
+      border: 1px solid rgba(110, 231, 247, 0.3);
+      border-radius: 8px;
+    }
+    .back-link:hover { background: rgba(110, 231, 247, 0.1); }
+    nav.toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+    }
+    nav.toc a {
+      font-size: 0.8rem;
+      color: var(--text);
+      text-decoration: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+    }
+    nav.toc a:hover { border-color: var(--accent); color: var(--accent); }
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin: 2.5rem 0 0.35rem;
+      color: var(--accent);
+    }
+    .section-desc {
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-bottom: 1rem;
+    }
+    .grid-web {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 1.25rem;
+    }
+    .grid-mobile {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 260px));
+      gap: 1.25rem;
+    }
+    figure {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    figcaption {
+      padding: 0.75rem 1rem;
+      font-size: 0.83rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+    figcaption strong { color: var(--text); display: block; margin-bottom: 0.15rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Local Super-App (JEKLOK) — Semua Role &amp; Halaman</h1>
+        <p class="subtitle">Transportasi Lokal (Ojek Motor) &amp; Pesan-Antar Kuliner Berbasis Geofencing PostGIS</p>
+      </div>
+      <a href="../index.html" class="back-link">← Kembali ke Portfolio</a>
+    </header>
+
+    <nav class="toc">
+      <a href="#web-auth">Web: Auth &amp; Registrasi</a>
+      <a href="#web-admin">Web: Admin / Super Admin</a>
+      <a href="#web-merchant">Web: Portal Pemilik Warung</a>
+      <a href="#mobile-auth">Mobile: Auth &amp; Pendaftaran</a>
+      <a href="#mobile-customer">Mobile: Pelanggan</a>
+      <a href="#mobile-driver">Mobile: Mitra Driver</a>
+      <a href="#mobile-merchant">Mobile: Pemilik Warung</a>
+    </nav>
+
+    <h2 id="web-auth">Web — Autentikasi &amp; Pendaftaran Publik</h2>
+    <p class="section-desc">Halaman login administrator/merchant serta formulir pendaftaran mitra warung mandiri.</p>
+    <div class="grid-web">
+      <figure>
+        <a href="web-login.png" target="_blank"><img src="web-login.png" alt="Web Login" loading="lazy" /></a>
+        <figcaption><strong>Login Portal</strong>Masuk untuk Admin Operasional &amp; Pemilik Warung</figcaption>
+      </figure>
+      <figure>
+        <a href="web-register-merchant.png" target="_blank"><img src="web-register-merchant.png" alt="Web Register Merchant" loading="lazy" /></a>
+        <figcaption><strong>Daftar Mitra Warung</strong>Registrasi warung &amp; penentuan titik koordinat peta</figcaption>
+      </figure>
+    </div>
+
+    <h2 id="web-admin">Web — Role Admin / Super Admin (Next.js 16)</h2>
+    <p class="section-desc">Command center lengkap untuk mengelola zona geofencing, tarif dinamis, mitra driver, merchant, komisi, pajak, dan live GPS monitor.</p>
+    <div class="grid-web">
+      <figure>
+        <a href="web-dashboard.png" target="_blank"><img src="web-dashboard.png" alt="Dashboard Utama" loading="lazy" /></a>
+        <figcaption><strong>Dashboard Utama (/)</strong>Ringkasan operasional, grafik pesanan &amp; rasio armada</figcaption>
+      </figure>
+      <figure>
+        <a href="web-zones.png" target="_blank"><img src="web-zones.png" alt="Zona dan Tarif Dinamis" loading="lazy" /></a>
+        <figcaption><strong>Zona &amp; Tarif Dinamis (/zones)</strong>Pengaturan Multi-Zona (Strict vs Flexible) &amp; surge pricing</figcaption>
+      </figure>
+      <figure>
+        <a href="web-drivers.png" target="_blank"><img src="web-drivers.png" alt="Manajemen Driver" loading="lazy" /></a>
+        <figcaption><strong>Manajemen Driver (/drivers)</strong>Verifikasi mitra driver, izin layanan &amp; status akun</figcaption>
+      </figure>
+      <figure>
+        <a href="web-merchants.png" target="_blank"><img src="web-merchants.png" alt="Merchant dan Menu" loading="lazy" /></a>
+        <figcaption><strong>Merchant &amp; Menu (/merchants)</strong>Katalog warung lokal, persetujuan ACC &amp; kelola menu</figcaption>
+      </figure>
+      <figure>
+        <a href="web-merchant-categories.png" target="_blank"><img src="web-merchant-categories.png" alt="Kategori Warung" loading="lazy" /></a>
+        <figcaption><strong>Kategori Warung (/merchant-categories)</strong>Pengelolaan kategori kuliner &amp; toko lokal</figcaption>
+      </figure>
+      <figure>
+        <a href="web-monitor.png" target="_blank"><img src="web-monitor.png" alt="Live Monitoring Peta" loading="lazy" /></a>
+        <figcaption><strong>Live Monitoring Peta (/monitor)</strong>Sebaran posisi GPS driver online secara real-time (Leaflet)</figcaption>
+      </figure>
+      <figure>
+        <a href="web-commissions.png" target="_blank"><img src="web-commissions.png" alt="Buku Besar dan Setoran" loading="lazy" /></a>
+        <figcaption><strong>Buku Besar &amp; Setoran (/commissions)</strong>Rekap saldo hutang komisi driver &amp; pencatatan setoran kas</figcaption>
+      </figure>
+      <figure>
+        <a href="web-tax-report.png" target="_blank"><img src="web-tax-report.png" alt="Laporan Pajak" loading="lazy" /></a>
+        <figcaption><strong>Laporan Pajak (/tax-report)</strong>Rekapitulasi pajak operasional &amp; transaksi sistem</figcaption>
+      </figure>
+      <figure>
+        <a href="web-legal-terms.png" target="_blank"><img src="web-legal-terms.png" alt="Ketentuan Hukum Driver" loading="lazy" /></a>
+        <figcaption><strong>Ketentuan Hukum Driver (/legal-terms)</strong>Pengaturan syarat &amp; ketentuan kemitraan driver</figcaption>
+      </figure>
+      <figure>
+        <a href="web-orders.png" target="_blank"><img src="web-orders.png" alt="Daftar Pesanan" loading="lazy" /></a>
+        <figcaption><strong>Daftar Pesanan (/orders)</strong>Riwayat seluruh transaksi ojek motor &amp; kuliner</figcaption>
+      </figure>
+    </div>
+
+    <h2 id="web-merchant">Web — Role Pemilik Warung / Merchant Owner</h2>
+    <p class="section-desc">Portal web khusus pemilik warung untuk memantau pesanan masuk, omset, dan mengelola cabang warung.</p>
+    <div class="grid-web">
+      <figure>
+        <a href="web-merchant-portal.png" target="_blank"><img src="web-merchant-portal.png" alt="Merchant Portal" loading="lazy" /></a>
+        <figcaption><strong>Portal Pemilik Warung (/merchant-portal)</strong>Monitoring pesanan &amp; laporan penjualan warung</figcaption>
+      </figure>
+      <figure>
+        <a href="web-merchant-portal-stores.png" target="_blank"><img src="web-merchant-portal-stores.png" alt="Kelola Warung dan Menu" loading="lazy" /></a>
+        <figcaption><strong>Kelola Warung &amp; Menu (/merchant-portal/stores)</strong>Manajemen status buka/tutup &amp; daftar menu warung</figcaption>
+      </figure>
+    </div>
+
+    <h2 id="mobile-auth">Mobile (React Native 0.88) — Auth &amp; Pendaftaran</h2>
+    <p class="section-desc">Layar masuk dan pendaftaran terpadu untuk Pelanggan dan Mitra Driver di Android.</p>
+    <div class="grid-mobile">
+      <figure>
+        <a href="mobile-login.png" target="_blank"><img src="mobile-login.png" alt="Mobile Login" loading="lazy" /></a>
+        <figcaption><strong>Login Screen</strong>Pemilihan akun demo &amp; login multi-role</figcaption>
+      </figure>
+      <figure>
+        <a href="mobile-register-customer.png" target="_blank"><img src="mobile-register-customer.png" alt="Daftar Pelanggan" loading="lazy" /></a>
+        <figcaption><strong>Daftar Pelanggan</strong>Registrasi akun warga dengan Select2 wilayah domisili</figcaption>
+      </figure>
+      <figure>
+        <a href="mobile-register-customer-zone-picker.png" target="_blank"><img src="mobile-register-customer-zone-picker.png" alt="Pilih Wilayah Domisili" loading="lazy" /></a>
+        <figcaption><strong>Pilih Wilayah Domisili</strong>Select2 server-side search &amp; infinite scroll</figcaption>
+      </figure>
+    </div>
+
+    <h2 id="mobile-customer">Mobile — Role Pelanggan (Customer)</h2>
+    <p class="section-desc">Pemesanan ojek motor dan kuliner lokal, pantauan status pesanan real-time, serta riwayat transaksi.</p>
+    <div class="grid-mobile">
+      <figure>
+        <a href="mobile-customer-home.png" target="_blank"><img src="mobile-customer-home.png" alt="Beranda Pelanggan" loading="lazy" /></a>
+        <figcaption><strong>Beranda Pelanggan</strong>Menu Ojek, Kuliner Lokal &amp; banner pesanan aktif</figcaption>
+      </figure>
+      <figure>
+        <a href="mobile-customer-merchant.png" target="_blank"><img src="mobile-customer-merchant.png" alt="Detail Warung" loading="lazy" /></a>
+        <figcaption><strong>Detail Warung &amp; Menu</strong>Pilih menu makanan &amp; keranjang pesanan</figcaption>
+      </figure>
+      <figure>
+        <a href="mobile-customer-tracking.png" target="_blank"><img src="mobile-customer-tracking.png" alt="Pelacakan Pesanan" loading="lazy" /></a>
+        <figcaption><strong>Pantau Pesanan</strong>Status real-time &amp; rute pengiriman</figcaption>
+      </figure>
+      <figure>
+        <a href="mobile-customer-history.png" target="_blank"><img src="mobile-customer-history.png" alt="Riwayat Pesanan" loading="lazy" /></a>
+        <figcaption><strong>Riwayat Pesanan</strong>Daftar transaksi selesai maupun dibatalkan</figcaption>
+      </figure>
+    </div>
+
+    <h2 id="mobile-driver">Mobile — Role Mitra Driver</h2>
+    <p class="section-desc">Gerbang keamanan biometrik verifikasi wajah sebelum driver dapat menerima order dan masuk beranda driver.</p>
+    <div class="grid-mobile">
+      <figure>
+        <a href="mobile-driver-face-gate.png" target="_blank"><img src="mobile-driver-face-gate.png" alt="Verifikasi Wajah Driver" loading="lazy" /></a>
+        <figcaption><strong>Biometric Face Gate</strong>Verifikasi wajah wajib sebelum menerima pesanan</figcaption>
+      </figure>
+    </div>
+
+    <h2 id="mobile-merchant">Mobile — Role Pemilik Warung (Merchant Owner)</h2>
+    <p class="section-desc">Aplikasi mobile pemilik warung untuk menerima/menolak pesanan makanan dan mengatur status buka/tutup warung.</p>
+    <div class="grid-mobile">
+      <figure>
+        <a href="mobile-merchant-orders.png" target="_blank"><img src="mobile-merchant-orders.png" alt="Pesanan Pemilik Warung" loading="lazy" /></a>
+        <figcaption><strong>Pesanan &amp; Laporan</strong>Terima/tolak pesanan masuk &amp; pantau omset</figcaption>
+      </figure>
+      <figure>
+        <a href="mobile-merchant-menu.png" target="_blank"><img src="mobile-merchant-menu.png" alt="Warung dan Menu" loading="lazy" /></a>
+        <figcaption><strong>Warung &amp; Menu</strong>Toggle buka/tutup warung &amp; kelola menu</figcaption>
+      </figure>
+    </div>
+  </div>
+</body>
+</html>
